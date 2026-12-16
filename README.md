@@ -280,6 +280,6 @@ Set-ADForestMode -Forest supdeco.test -ForestMode Windows2025Forest
 
 <div align="center">
 
-**Auteur :** [Aliou Barry] · Projet Windows Server · Décembre 2026
+**Auteur :** Aliou Barry · Projet Windows Server · Décembre 2026
 
 </div>
