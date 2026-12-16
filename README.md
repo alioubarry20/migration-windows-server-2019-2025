@@ -38,7 +38,7 @@ Ce projet consiste à migrer le domaine **`supdeco.test`**, hébergé sur un con
 - [x] Ajouter un contrôleur Windows Server 2025 au domaine existant
 - [x] Transférer les rôles FSMO
 - [x] Rétrograder l'ancien contrôleur
-- [ ] Élever le niveau fonctionnel du domaine et de la forêt *(étape finale, à documenter)*
+- [ ] Élever le niveau fonctionnel du domaine et de la forêt *(deja fait dans le rapport officiel)*
 
 ---
 
